@@ -7,7 +7,7 @@
   <meta name="description" content="Verslag van een werkbezoek van studenten Digitale Vormgeving aan ontwerpbureau Studio Loods 8.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Lora:wght@500;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300..800&family=Leckerli+One&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
@@ -15,10 +15,9 @@
 
   <header class="hero">
     <a href="#hoofdinhoud" class="skip-link">Ga naar hoofdinhoud</a>
-    <img class="hero-achtergrond" src="https://placehold.co/1600x900/17160f/17160f?text=Studio+Loods+8" alt="" width="1600" height="900">
 
-    <div class="hero-top">
-      <p class="badge"><span class="stip"></span> Jane Doe</p>
+    <div class="topbalk">
+      <p class="woordmerk">Jane Doe</p>
       <nav aria-label="Hoofdnavigatie">
         <ul>
           <li><a href="index.html" aria-current="page">Werkbezoek</a></li>
@@ -27,17 +26,44 @@
       </nav>
     </div>
 
-    <div class="hero-inhoud">
-      <p class="hero-eyebrow">Werkbezoek · September 2026</p>
-      <h1>Studio Loods 8</h1>
+    <div class="hero-raster">
+      <div class="hero-tekst">
+        <p class="eyebrow">Werkbezoek, september 2026</p>
+        <h1>Studio <em>Loods 8</em></h1>
+      </div>
+      <figure class="boog">
+        <img src="https://placehold.co/600x760/4d6f69/aeb8f6?text=Studio+Loods+8" alt="Het atelier van Studio Loods 8 in een oude textielloods" width="600" height="760">
+      </figure>
     </div>
 
-    <div class="hero-meta">
-      <p class="hero-meta-label">Verslag door</p>
-      <p class="hero-meta-naam"><a href="mailto:jane.doe@voorbeeld.be">Jane Doe</a></p>
-      <p class="hero-meta-rol">Student Digitale Vormgeving</p>
-    </div>
+    <dl class="meta-rij">
+      <div>
+        <dt>Verslag door</dt>
+        <dd><a href="mailto:jane.doe@voorbeeld.be">Jane Doe</a></dd>
+      </div>
+      <div>
+        <dt>Opleiding</dt>
+        <dd>Digitale Vormgeving, PXL</dd>
+      </div>
+      <div>
+        <dt>Bureau</dt>
+        <dd>Branding · UI/UX · Motion</dd>
+      </div>
+    </dl>
   </header>
+
+  <div class="lichtkrant" aria-hidden="true">
+    <p class="lichtkrant-spoor">
+      <span>Branding</span> <span class="ster">✦</span>
+      <span><em>UI/UX</em> design</span> <span class="ster">✦</span>
+      <span>Motion <em>design</em></span> <span class="ster">✦</span>
+      <span>Een dag in <em>de loods</em></span> <span class="ster">✦</span>
+      <span>Branding</span> <span class="ster">✦</span>
+      <span><em>UI/UX</em> design</span> <span class="ster">✦</span>
+      <span>Motion <em>design</em></span> <span class="ster">✦</span>
+      <span>Een dag in <em>de loods</em></span> <span class="ster">✦</span>
+    </p>
+  </div>
 
   <main id="hoofdinhoud">
 
@@ -48,63 +74,57 @@
         Vormgeving naar <strong>Studio Loods 8</strong>, een klein ontwerpbureau
         gevestigd in een oude textielloods. Het bureau bestaat uit een team van
         zes designers en werkt voor kmo's en start-ups aan branding, UI/UX-design
-        en motion design. Dit verslag is fictief en dient als lesvoorbeeld.
+        en motion design.
       </p>
+      <p class="voetnoot">Dit verslag is fictief en dient als lesvoorbeeld.</p>
     </section>
 
-    <hr class="scheiding">
-
     <section id="aansprak" aria-labelledby="aansprak-titel">
-      <div class="sectie-titel">
-        <span class="bolletje"></span>
+      <div class="sectie-kop">
+        <p class="eyebrow">Hoofdstuk 01</p>
         <h2 id="aansprak-titel">Wat mij aansprak</h2>
       </div>
-      <div class="kaarten-grid">
-        <article class="info-kaart">
-          <span class="emoji" aria-hidden="true">🤝</span>
+      <ol class="rijen">
+        <li>
           <h3>Informele werksfeer</h3>
           <p>De informele, open werksfeer en het platte team zonder strikte hiërarchie.</p>
           <p class="label">Team</p>
-        </article>
-        <article class="info-kaart">
-          <span class="emoji" aria-hidden="true">🎨</span>
+        </li>
+        <li>
           <h3>Afwisseling in disciplines</h3>
           <p>De afwisseling tussen branding, UI/UX en motion design binnen één bureau.</p>
           <p class="label">Disciplines</p>
-        </article>
-        <article class="info-kaart">
-          <span class="emoji" aria-hidden="true">💡</span>
+        </li>
+        <li>
           <h3>Eigen inbreng</h3>
           <p>De vrijheid om zelf een eerste ontwerprichting voor te stellen aan een klant.</p>
           <p class="label">Autonomie</p>
-        </article>
-        <article class="info-kaart">
-          <span class="emoji" aria-hidden="true">🛠️</span>
+        </li>
+        <li>
           <h3>Vertrouwde tools</h3>
           <p>Het gebruik van tools die we ook op school leren, zoals Figma en Adobe Illustrator.</p>
           <p class="label">Tools</p>
-        </article>
-      </div>
+        </li>
+      </ol>
     </section>
 
-    <hr class="scheiding">
-
-    <section id="jobinhoud" aria-labelledby="jobinhoud-titel">
-      <div class="sectie-titel">
-        <span class="bolletje"></span>
-        <h2 id="jobinhoud-titel">Wat we te zien kregen: de jobinhoud</h2>
+    <section id="jobinhoud" class="donker" aria-labelledby="jobinhoud-titel">
+      <div class="sectie-kop">
+        <p class="eyebrow">Hoofdstuk 02</p>
+        <h2 id="jobinhoud-titel">Wat we te zien kregen: <em>de jobinhoud</em></h2>
+        <p class="sectie-intro">
+          Tijdens de rondleiding gaven twee designers uitleg over hun dagelijkse
+          taken. Dat gaf een heel ander beeld dan verwacht:
+        </p>
       </div>
-      <p class="sectie-intro">
-        Tijdens de rondleiding gaven twee designers uitleg over hun dagelijkse
-        taken. Dat gaf een heel ander beeld dan verwacht:
-      </p>
 
       <div class="zigzag">
-        <div class="zigzag-media">
-          <img src="https://placehold.co/700x500?text=UI%2FUX-designer" alt="Werkplek van de UI/UX-designer met wireframes en een klikbaar prototype in Figma" width="700" height="500" loading="lazy">
-        </div>
+        <figure class="zigzag-media">
+          <img src="https://placehold.co/700x500/aeb8f6/305952?text=UI%2FUX-designer" alt="Werkplek van de UI/UX-designer met wireframes en een klikbaar prototype in Figma" width="700" height="500" loading="lazy">
+        </figure>
         <article class="zigzag-tekst">
-          <p class="zigzag-eyebrow">Rol</p>
+          <p class="groot-nummer" aria-hidden="true">01</p>
+          <p class="eyebrow">Rol</p>
           <h3>UI/UX-designer</h3>
           <p>
             Start elk project met gebruikersonderzoek en gesprekken met de klant.
@@ -116,11 +136,12 @@
       </div>
 
       <div class="zigzag zigzag--rechts">
-        <div class="zigzag-media">
-          <img src="https://placehold.co/700x500?text=Motion+designer" alt="Werkplek van de motion designer met een storyboard en animatielagen" width="700" height="500" loading="lazy">
-        </div>
+        <figure class="zigzag-media">
+          <img src="https://placehold.co/700x500/54f7c3/305952?text=Motion+designer" alt="Werkplek van de motion designer met een storyboard en animatielagen" width="700" height="500" loading="lazy">
+        </figure>
         <article class="zigzag-tekst">
-          <p class="zigzag-eyebrow">Rol</p>
+          <p class="groot-nummer" aria-hidden="true">02</p>
+          <p class="eyebrow">Rol</p>
           <h3>Motion designer</h3>
           <p>
             Werkt aan korte animaties en video-content voor sociale media en
@@ -130,27 +151,24 @@
         </article>
       </div>
 
-      <p>
+      <p class="citaat">
         Beiden gaven aan dat een groot deel van hun tijd naar overleg en
-        planning gaat, en minder naar het "puur tekenen" dan ik had verwacht.
+        planning gaat, en minder naar het <em>"puur tekenen"</em> dan ik had verwacht.
       </p>
     </section>
 
-    <hr class="scheiding">
-
     <section id="leerpunten" aria-labelledby="leerpunten-titel">
-      <div class="sectie-titel">
-        <span class="bolletje"></span>
+      <div class="sectie-kop">
+        <p class="eyebrow">Hoofdstuk 03</p>
         <h2 id="leerpunten-titel">Wat ik leerde</h2>
+        <p class="sectie-intro">
+          Hieronder lees je wat ik vooraf verwachtte, wat tegenviel en wat ik er
+          nu van denk.
+        </p>
       </div>
-      <p class="sectie-intro">
-        Een dag meelopen leert je dingen die een brochure niet vertelt — over
-        mijn verwachtingen vooraf, de minder leuke kanten, en mijn conclusie
-        achteraf.
-      </p>
-      <div class="kaarten-grid">
-        <article class="info-kaart" id="verwachtingen">
-          <span class="emoji" aria-hidden="true">💭</span>
+      <div class="kolommen">
+        <article id="verwachtingen">
+          <p class="eyebrow">Verwachting</p>
           <h3>Vooraf verwacht</h3>
           <p>
             Ik verwachtte een bureau waar mensen vooral stil achter een scherm zitten
@@ -160,10 +178,9 @@
             klantcontact zou zijn, en dat designers vooral opdrachten kregen
             doorgestuurd via een projectleider.
           </p>
-          <p class="label">Verwachting</p>
         </article>
-        <article class="info-kaart" id="kritisch">
-          <span class="emoji" aria-hidden="true">⚠️</span>
+        <article id="kritisch">
+          <p class="eyebrow">Realiteit</p>
           <h3>Wat minder meeviel</h3>
           <p>
             Sommige designers gaven aan dat strakke deadlines en eindeloze
@@ -171,28 +188,32 @@
             administratief werk, zoals het bijhouden van uren per project, dat
             minder met creativiteit te maken heeft.
           </p>
-          <p class="label">Realiteit</p>
         </article>
-        <aside class="info-kaart" id="conclusie" aria-labelledby="conclusie-titel">
-          <span class="emoji" aria-hidden="true">✅</span>
-          <h3 id="conclusie-titel">Mijn conclusie</h3>
-          <p>
-            Ik vond het een leerrijk en aangenaam bezoek. Het bureau werkte
-            creatiever en meer overlegd dan ik had verwacht, en dat sprak me aan.
-            Het beeld dat digitale vormgeving vooral "mooi tekenen" is, klopte niet:
-            onderzoek, overleg en samenwerking nemen minstens evenveel plaats in.
-            Ik zou zeker overwegen om ooit stage te lopen bij een bureau zoals dit.
-          </p>
-          <p class="label">Conclusie</p>
-        </aside>
       </div>
+
+      <aside id="conclusie" aria-labelledby="conclusie-titel">
+        <h3 id="conclusie-titel" class="eyebrow">Mijn conclusie</h3>
+        <p class="conclusie-kern">
+          Er wordt minder getekend dan ik dacht, en veel meer
+          <em>overlegd</em>.
+        </p>
+        <p>
+          Ik vond het een leerrijk bezoek. Er werd veel meer overlegd dan ik had
+          verwacht, en dat vond ik net fijn. Ik dacht dat digitale vormgeving
+          vooral mooi tekenen was, maar onderzoek en samenwerken nemen minstens
+          evenveel tijd in. Stage lopen bij een bureau als dit zie ik wel zitten.
+        </p>
+      </aside>
     </section>
 
   </main>
 
   <footer>
-    <p>Verslag door Jane Doe — <a href="portfolio.html">bekijk mijn portfolio</a></p>
-    <p>&copy; 2026 — Lesvoorbeeld Digitale Vormgeving, Hogeschool PXL</p>
+    <p class="footer-groot"><a href="portfolio.html">Bekijk mijn <em>portfolio</em> <span aria-hidden="true">→</span></a></p>
+    <div class="footer-onder">
+      <p>Verslag door Jane Doe</p>
+      <p>&copy; 2026 — Lesvoorbeeld Digitale Vormgeving, Hogeschool PXL</p>
+    </div>
   </footer>
 
 </body>

@@ -7,16 +7,16 @@
   <meta name="description" content="Portfolio van Jane Doe, student Digitale Vormgeving: projecten in branding, UI/UX en motion design.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Lora:wght@500;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300..800&family=Leckerli+One&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
 <body>
 
-  <header>
+  <header class="kop-portfolio">
     <a href="#hoofdinhoud" class="skip-link">Ga naar hoofdinhoud</a>
-    <div class="hero-top">
-      <p class="badge"><span class="stip"></span> Jane Doe</p>
+    <div class="topbalk">
+      <p class="woordmerk">Jane Doe</p>
       <nav aria-label="Hoofdnavigatie">
         <ul>
           <li><a href="index.html">Werkbezoek</a></li>
@@ -25,83 +25,90 @@
       </nav>
     </div>
     <h1>Portfolio</h1>
+    <dl class="meta-rij">
+      <div>
+        <dt>Student</dt>
+        <dd>Digitale Vormgeving</dd>
+      </div>
+      <div>
+        <dt>School</dt>
+        <dd>Hogeschool PXL</dd>
+      </div>
+      <div>
+        <dt>Focus</dt>
+        <dd>Branding · UI/UX · Motion</dd>
+      </div>
+    </dl>
   </header>
 
   <main id="hoofdinhoud">
 
     <section id="over-mij" aria-labelledby="over-mij-titel">
-      <figure class="profielfoto">
-        <img src="https://placehold.co/300x300?text=Jane" alt="Portretfoto van Jane Doe" width="300" height="300" loading="lazy">
+      <figure class="boog profielfoto">
+        <img src="https://placehold.co/480x600/aeb8f6/305952?text=Jane" alt="Portretfoto van Jane Doe" width="480" height="600" loading="lazy">
       </figure>
       <div class="over-mij-tekst">
-        <div class="sectie-titel">
-          <span class="bolletje"></span>
-          <h2 id="over-mij-titel">Hoi, ik ben Jane</h2>
-        </div>
-        <p>
+        <p class="eyebrow">Over mij</p>
+        <h2 id="over-mij-titel">Hoi, ik ben <em>Jane</em></h2>
+        <p class="lede">
           Ik ben eerstejaarsstudent Digitale Vormgeving aan Hogeschool PXL.
-          Ik hou van helder, speels ontwerp met een sterke basis in typografie
-          en kleur. Mijn interesse gaat vooral uit naar branding en UI/UX-design,
-          met motion design als leuke uitdaging erbij. Op deze pagina vind je
-          een selectie van projecten waar ik met veel plezier aan werkte.
+          Ik hou van ontwerpen die helder en speels zijn, en ik let vooral op
+          typografie en kleur.
+        </p>
+        <p>
+          Branding en UI/UX-design trekken me het meest aan. Motion design vind ik
+          moeilijker, maar net daarom leuk. Hieronder staan een paar projecten
+          waar ik graag aan gewerkt heb.
         </p>
       </div>
     </section>
 
-    <hr class="scheiding">
-
     <section id="motivatie" aria-labelledby="motivatie-titel">
-      <div class="sectie-titel">
-        <span class="bolletje"></span>
+      <div class="sectie-kop">
+        <p class="eyebrow">Motivatie</p>
         <h2 id="motivatie-titel">Waarom ik designer wil worden</h2>
       </div>
-      <div class="kaarten-grid">
-        <article class="info-kaart">
-          <span class="emoji" aria-hidden="true">🎨</span>
+      <ol class="rijen">
+        <li>
           <h3>Vorm geven aan ideeën</h3>
-          <p>Ik vind het fascinerend hoe een goed ontwerp een abstract idee meteen duidelijk en aantrekkelijk maakt. Die vertaalslag van concept naar beeld trekt me het meest aan.</p>
+          <p>Ik vind het leuk om te zien hoe een goed ontwerp een vaag idee ineens duidelijk maakt. Van een idee naar een beeld gaan, dat vind ik het fijnste deel van het werk.</p>
           <p class="label">Creativiteit</p>
-        </article>
-        <article class="info-kaart">
-          <span class="emoji" aria-hidden="true">🧩</span>
+        </li>
+        <li>
           <h3>Problemen oplossen</h3>
-          <p>Design is voor mij meer dan iets mooi maken: het is nadenken over hoe iemand een product of dienst ervaart, en daar een werkende oplossing voor bedenken.</p>
+          <p>Een ontwerp moet ook werken. Ik denk graag na over hoe iemand een app of website gebruikt, en hoe ik dat makkelijker kan maken.</p>
           <p class="label">UX-denken</p>
-        </article>
-        <article class="info-kaart">
-          <span class="emoji" aria-hidden="true">🌱</span>
+        </li>
+        <li>
           <h3>Blijven leren</h3>
-          <p>De sector verandert snel, met steeds nieuwe tools en trends. Die constante groei spreekt me aan; ik wil een vak uitoefenen waarin ik nooit uitgeleerd raak.</p>
+          <p>Er komen steeds nieuwe tools en trends bij. Dat vind ik net leuk: ik wil een job waarin ik blijf bijleren.</p>
           <p class="label">Groei</p>
-        </article>
-        <article class="info-kaart">
-          <span class="emoji" aria-hidden="true">🤝</span>
+        </li>
+        <li>
           <h3>Samen bouwen aan een merk</h3>
-          <p>Tijdens mijn werkbezoek aan Studio Loods 8 zag ik hoe designers nauw samenwerken met klanten en elkaar. Die combinatie van creativiteit en overleg is precies wat ik zoek in mijn toekomstige job.</p>
+          <p>Bij Studio Loods 8 zag ik hoe de designers samenwerken met elkaar en met hun klanten. Zo wil ik later ook werken: creatief bezig zijn, maar wel samen.</p>
           <p class="label">Samenwerking</p>
-        </article>
-      </div>
+        </li>
+      </ol>
     </section>
 
-    <hr class="scheiding">
-
-    <section id="projecten" aria-labelledby="projecten-titel">
-      <div class="sectie-titel">
-        <span class="bolletje"></span>
+    <section id="projecten" class="donker" aria-labelledby="projecten-titel">
+      <div class="sectie-kop">
+        <p class="eyebrow">Geselecteerd werk</p>
         <h2 id="projecten-titel">Projecten</h2>
       </div>
 
-      <article class="project-kaart">
+      <article class="project">
         <figure>
-          <img src="https://placehold.co/500x350?text=Brand+Koffiebar+Mos" alt="Huisstijl voor koffiebar Mos: logo, koffiebekers en gevelbord" width="500" height="350" loading="lazy">
+          <img src="https://placehold.co/800x560/aeb8f6/305952?text=Brand+Koffiebar+Mos" alt="Huisstijl voor koffiebar Mos: logo, koffiebekers en gevelbord" width="800" height="560" loading="lazy">
         </figure>
         <div class="project-info">
-          <span class="emoji" aria-hidden="true">☕</span>
+          <p class="groot-nummer" aria-hidden="true">01</p>
           <h3>Huisstijl koffiebar "Mos"</h3>
           <p>
             Volledige huisstijl voor een fictieve koffiebar: logo, kleurenpalet,
-            verpakking en socialmedia-templates. Focus lag op een warme,
-            plantaardige uitstraling passend bij het duurzame concept.
+            verpakking en socialmedia-templates. Omdat de koffiebar draait rond duurzaamheid, koos ik voor warme
+            kleuren en vormen uit de natuur.
           </p>
           <ul class="project-tags">
             <li>Branding</li>
@@ -110,12 +117,12 @@
         </div>
       </article>
 
-      <article class="project-kaart">
+      <article class="project">
         <figure>
-          <img src="https://placehold.co/500x350?text=App+PlantMaatje" alt="Schermontwerpen van de mobiele app PlantMaatje" width="500" height="350" loading="lazy">
+          <img src="https://placehold.co/800x560/54f7c3/305952?text=App+PlantMaatje" alt="Schermontwerpen van de mobiele app PlantMaatje" width="800" height="560" loading="lazy">
         </figure>
         <div class="project-info">
-          <span class="emoji" aria-hidden="true">📱</span>
+          <p class="groot-nummer" aria-hidden="true">02</p>
           <h3>App-concept "PlantMaatje"</h3>
           <p>
             UI/UX-ontwerp voor een app die je helpt bij het verzorgen van
@@ -129,17 +136,17 @@
         </div>
       </article>
 
-      <article class="project-kaart">
+      <article class="project">
         <figure>
-          <img src="https://placehold.co/500x350?text=Motion+Intro" alt="Storyboardframes van een animatie-intro voor een YouTube-kanaal" width="500" height="350" loading="lazy">
+          <img src="https://placehold.co/800x560/f4f6f5/305952?text=Motion+Intro" alt="Storyboardframes van een animatie-intro voor een YouTube-kanaal" width="800" height="560" loading="lazy">
         </figure>
         <div class="project-info">
-          <span class="emoji" aria-hidden="true">🎬</span>
+          <p class="groot-nummer" aria-hidden="true">03</p>
           <h3>Animatie-intro voor YouTube-kanaal</h3>
           <p>
-            Kortlopende animatie van vijf seconden als opener voor een
-            fictief YouTube-kanaal over illustratie. Opgebouwd vanuit een
-            eigen storyboard, met aandacht voor ritme en typografie in beweging.
+            Een animatie van vijf seconden als intro voor een verzonnen
+            YouTube-kanaal over illustratie. Ik begon met een eigen storyboard en
+            werkte vooral aan het ritme en aan de bewegende tekst.
           </p>
           <ul class="project-tags">
             <li>Motion design</li>
@@ -149,33 +156,36 @@
       </article>
     </section>
 
-    <hr class="scheiding">
-
     <section id="kleurenpalet" aria-labelledby="kleurenpalet-titel">
-      <div class="sectie-titel">
-        <span class="bolletje"></span>
+      <div class="sectie-kop">
+        <p class="eyebrow">Stijl</p>
         <h2 id="kleurenpalet-titel">Mijn kleurenpalet</h2>
+        <p class="sectie-intro">
+          Dit zijn de kleuren die ik het vaakst gebruik. Klik op
+          een kleur om de hexcode te kopiëren.
+        </p>
       </div>
-      <p>
-        Een greep uit de kleuren die ik het vaakst gebruik in mijn werk. Klik op
-        een kleur om de hexcode te kopiëren.
-      </p>
       <ul class="kleuren-grid">
-        <li><button type="button" class="kleurstaal" data-hex="#7A4A2B">#7A4A2B</button></li>
-        <li><button type="button" class="kleurstaal" data-hex="#3E7C59">#3E7C59</button></li>
-        <li><button type="button" class="kleurstaal" data-hex="#E8A33D">#E8A33D</button></li>
-        <li><button type="button" class="kleurstaal" data-hex="#2B4C7E">#2B4C7E</button></li>
-        <li><button type="button" class="kleurstaal" data-hex="#C4553D">#C4553D</button></li>
-        <li><button type="button" class="kleurstaal" data-hex="#F4EBDD">#F4EBDD</button></li>
+        <li><button type="button" class="kleurstaal" data-hex="#AEB8F6">#AEB8F6</button></li>
+        <li><button type="button" class="kleurstaal" data-hex="#305952">#305952</button></li>
+        <li><button type="button" class="kleurstaal" data-hex="#54F7C3">#54F7C3</button></li>
+        <li><button type="button" class="kleurstaal" data-hex="#FFFFFF">#FFFFFF</button></li>
       </ul>
       <p class="kleur-feedback" role="status" aria-live="polite"></p>
+      <p class="font-uitleg">
+        Daarbij combineer ik <span class="font-script">Leckerli One</span> voor
+        titels met <strong>League Spartan</strong> voor koppen en lopende tekst.
+      </p>
     </section>
 
   </main>
 
   <footer>
-    <p>Contact: <a href="mailto:jane.doe@voorbeeld.be">jane.doe@voorbeeld.be</a></p>
-    <p>&copy; 2026 — Lesvoorbeeld Digitale Vormgeving, Hogeschool PXL</p>
+    <p class="footer-groot"><a href="mailto:jane.doe@voorbeeld.be">Laten we <em>praten</em> <span aria-hidden="true">→</span></a></p>
+    <div class="footer-onder">
+      <p>Contact: <a href="mailto:jane.doe@voorbeeld.be">jane.doe@voorbeeld.be</a></p>
+      <p>&copy; 2026 — Lesvoorbeeld Digitale Vormgeving, Hogeschool PXL</p>
+    </div>
   </footer>
 
 </body>
