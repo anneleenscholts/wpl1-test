@@ -11,10 +11,16 @@
   --papier: #f4f6f5;
   --lijn-licht: rgba(48, 89, 82, 0.25);
   --lijn-donker: rgba(255, 255, 255, 0.2);
-  --max-breedte: 1200px;
-  --rand: max(1.5rem, calc((100% - var(--max-breedte)) / 2));
+  --rand: 1.5rem;
   --font-script: "Leckerli One", cursive;
   --font-basis: "League Spartan", system-ui, sans-serif;
+}
+
+/* Vanaf 1248px (1200px + 2 x 1.5rem) centreert de rand de inhoud op 1200px breed */
+@media (min-width: 1248px) {
+  :root {
+    --rand: calc((100% - 1200px) / 2);
+  }
 }
 
 *,
