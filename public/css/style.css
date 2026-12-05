@@ -9,8 +9,8 @@
   --inkt: #1d3833;
   --wit: #fff;
   --papier: #f4f6f5;
-  --lijn-licht: rgb(48 89 82 / 0.25);
-  --lijn-donker: rgb(255 255 255 / 0.2);
+  --lijn-licht: rgba(48, 89, 82, 0.25);
+  --lijn-donker: rgba(255, 255, 255, 0.2);
   --max-breedte: 1200px;
   --rand: max(1.5rem, calc((100% - var(--max-breedte)) / 2));
   --font-script: "Leckerli One", cursive;
@@ -134,7 +134,7 @@ footer :focus-visible {
 .eyebrow::before {
   content: "";
   width: 0.45rem;
-  aspect-ratio: 1;
+  height: 0.45rem;
   border-radius: 50%;
   background: currentColor;
 }
@@ -170,15 +170,15 @@ nav ul {
 }
 
 nav a {
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid transparent;
   font-weight: 500;
   text-decoration: none;
 }
 
 nav a:hover,
 nav a[aria-current="page"] {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.4em;
+  border-bottom-color: currentColor;
 }
 
 /* Rij met kerngegevens onder de titel */
@@ -212,11 +212,6 @@ nav a[aria-current="page"] {
   font-weight: 500;
 }
 
-.meta-rij a {
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.25em;
-}
-
 /* Hero (werkbezoekpagina): donkergroen met boogvormige foto */
 
 header.hero {
@@ -232,7 +227,7 @@ header.hero {
 
 .hero nav a[aria-current="page"],
 .hero nav a:hover {
-  text-decoration-color: var(--mint);
+  border-bottom-color: var(--mint);
 }
 
 .hero-raster {
@@ -266,7 +261,6 @@ header.hero {
 
 .boog img {
   width: 100%;
-  aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: 999px 999px 0 0;
 }
@@ -280,7 +274,8 @@ header.hero {
 
 .lichtkrant {
   overflow: hidden;
-  border-block: 1px solid var(--groen);
+  border-top: 1px solid var(--groen);
+  border-bottom: 1px solid var(--groen);
   background: var(--lavendel);
   color: var(--inkt);
 }
@@ -349,7 +344,8 @@ section + section {
 }
 
 #intro {
-  padding-block: 7rem 5rem;
+  padding-top: 7rem;
+  padding-bottom: 5rem;
 }
 
 .lede {
@@ -755,7 +751,8 @@ footer {
   }
 
   section {
-    padding-block: 4rem;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
   }
 }
 
