@@ -5,6 +5,7 @@ on:
     branches: [ main ]
   pull_request:
     branches: [ main ]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -87,7 +88,11 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: 'public'
+          # Eigen naam per poging, zodat "Re-run" geen dubbel artifact geeft
+          name: github-pages-${{ github.run_attempt }}
 
       - name: Publiceren naar GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
